@@ -11,10 +11,10 @@
 # Zen 5 (znver5, AVX-512). Upstream's Linux release has no CUDA.
 
 pkgname=colibri-cuda-bin
-pkgver=2.3.0
+pkgver=2.4.0
 pkgrel=1
 _cudamajor=13
-_commit=2a89b1db88c2dac71d365c11385522da45e2e3b3
+_commit=3f367b9bd0b426db1856948c0df94219e1b1a0b7
 pkgdesc='Colibri MoE inference engine with CUDA (RTX 50) and Vulkan, prebuilt for Zen 5'
 arch=('x86_64')
 url='https://github.com/JustVugg/colibri'
@@ -29,7 +29,7 @@ provides=("colibri=$pkgver")
 conflicts=('colibri' 'colibri-bin' 'colibri-git' 'colibri-cuda')
 options=('!strip' '!debug')
 source=("$pkgname-$pkgver-$pkgrel-x86_64.tar.zst::https://github.com/LeonRein/paru-repository/releases/download/$pkgname-$pkgver-$pkgrel/$pkgname-$pkgver-$pkgrel-x86_64.tar.zst")
-sha256sums=('d3820436f8aa23a4f95791d0c1a95a6daa7b76cd1da72ae1005c96e70ee552d6')
+sha256sums=('acaa56b7a1baa1dc3fe58042a265eb43268ce8d9778d1fa2b3d0c5e2afd76d1d')
 
 package() {
 	cp -a usr "$pkgdir/"
